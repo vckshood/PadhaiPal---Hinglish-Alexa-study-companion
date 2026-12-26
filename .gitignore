@@ -2,5 +2,15 @@
 __pycache__/
 *.pyc
 .env
-data/
+# data/notes.zip is committed on purpose: the deployed app answers from it
 *.log
+.env.*
+!.env.example
+
+
+
+
+
+
+
+
